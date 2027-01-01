@@ -9,6 +9,8 @@ What every repository of [CobogOS](https://github.com/cobogos/cobogos) shares: t
 | `checks/` | Three checks: `commits`, `secrets`, and `lint` | Each workflow names them, at one commit |
 | `profile/` | The page of the organization | GitHub shows it at [github.com/cobogos](https://github.com/cobogos) |
 
+`profile/cover.svg` is a copy of `brand/cover-readme.svg` of `cobogos`. `profile/screens.webp` holds four screens of the Brise prototype, in the dark theme and the Accent Cobogó, taken on 2027-01-01. Both are drawn for CobogOS.
+
 ## Using the checks
 
 ```yaml
