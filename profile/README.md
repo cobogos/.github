@@ -1,19 +1,22 @@
 <a href="https://cobogos.org"><img src="https://raw.githubusercontent.com/cobogos/.github/main/profile/cover.svg" alt="CobogOS" width="100%"></a>
 
-**An open Android system with live tiles and one design language, made in Brazil.**
+**What if Windows Phone were launched today?**
 
-What if Windows Phone were launched today? CobogOS keeps what made it special: large, light type, flat color, tiles that are alive, and motion with a rhythm of its own. The whole system follows one design language, **Brise**, and not just the home screen.
+CobogOS is an open Android system, made in Brazil, in which everything follows one design language, **Brise**: the home screen, and also the notifications, Settings, the keyboard, and the apps that come with it.
 
-<img src="https://raw.githubusercontent.com/cobogos/.github/main/profile/screens.webp" alt="Four screens of CobogOS: the lock screen, Home with its tiles, the Action Center, and Personalization" width="100%">
+<img src="https://raw.githubusercontent.com/cobogos/.github/main/profile/screens.webp" alt="Four screens of CobogOS: Home with its tiles, the list of apps, the Action Center, and Settings" width="100%">
 
-<sub>From the design prototype.</sub>
+<sub>Photographed on CobogOS running in the emulator.</sub>
 
-- **One system.** A screen that looks like another system is a bug.
-- **Light and fast.** Every feature is built the way that costs the phone least, and is measured.
-- **Yours.** Corners, color, theme, wallpaper, and transparency are your choice.
-- **Open.** Apache 2.0, built on [LineageOS](https://lineageos.org).
+- **One system, all the way down.** A system screen that looks like another system is a bug.
+- **Tiles that are alive.** Every app has one, and it tells you what matters without being opened.
+- **Yours, and always beautiful.** Twelve accent colors, three corner styles, your wallpaper, and every combination legible.
+- **Light and fast, and measured.** The cost of every feature is written down, including the bad numbers.
+- **Open, in everything.** Apache 2.0, built on [LineageOS](https://lineageos.org), with the design and the decisions in public.
 
-It is being built, and **there is no version to install yet**. [The roadmap](https://github.com/cobogos/cobogos/blob/main/docs/roadmap.md) says what comes first.
+**The name.** A *cobogó* is a hollow building block that gives shade and still lets the light and the wind through a wall. It was patented in Recife, in the northeast of Brazil, in 1929, and named after its three creators: **Co**imbra, **Bo**eckmann, and **Gó**is. The plural is *cobogós*: the "OS" was already there.
+
+CobogOS is being built, and **there is no version to install yet**. Try the [prototype in your browser](https://cobogos.org/prototype/), or read [where it stands](https://github.com/cobogos/cobogos#readme).
 
 | To | Go to |
 |---|---|
@@ -22,4 +25,4 @@ It is being built, and **there is no version to install yet**. [The roadmap](htt
 | Get the whole source | [manifest](https://github.com/cobogos/manifest) |
 | Help | [How to contribute](https://github.com/cobogos/cobogos/blob/main/CONTRIBUTING.md) |
 
-A *cobogó* is a hollow building block that lets light and air through a wall, patented in Recife, Brazil, in 1929. CobogOS is an independent project, and has no connection with Microsoft or Google.
+CobogOS is an independent project, and has no connection with Microsoft or Google.
