@@ -1,0 +1,11 @@
+name: Commit format
+description: Conventional Commits with a scope, signed off by their author, in every commit and in the title of the pull request.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: python3 "$GITHUB_ACTION_PATH/check_commits.py" "$BASE..$HEAD"
+      env:
+        BASE: ${{ github.event.pull_request.base.sha }}
+        HEAD: ${{ github.event.pull_request.head.sha }}
+        TITLE: ${{ github.event.pull_request.title }}

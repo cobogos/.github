@@ -1,0 +1,7 @@
+name: Lint
+description: The security rules of the workflows, actionlint, ShellCheck, and that every XML, JSON, and Python file can be read.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: '"$GITHUB_ACTION_PATH/lint.sh" "$GITHUB_WORKSPACE"'
